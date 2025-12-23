@@ -3,82 +3,108 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>GOTY Archive 2023-2025 - 2025 Nominees</title>
     <link rel="stylesheet" href="css/styles.css" />
   </head>
   <body>
-    <a href="#main" class="skip-link">skip to main &darr;</a>
+    <a href="#main" class="skip-link">Skip to main content &darr;</a>
 
     <header class="main-header">
       <div class="logo">
         <img
           src="https://cdn.thegameawards.com//frontend/svgs/tga_icon_2024.svg"
-          alt=""
+          alt="The Game Awards official logo"
         />
         <p>The GOTY Archive 2023-2025</p>
       </div>
-      <nav class="main-nav">
+
+      <nav class="main-nav" aria-label="Main Navigation">
         <ul class="nav-list">
-          <li><a href="index.html" class="link-active">This Year (2025)</a></li>
+          <li>
+            <a href="index.html" class="link-active" aria-current="page"
+              >This Year (2025)</a
+            >
+          </li>
           <li><a href="2024.html">2024</a></li>
           <li><a href="2023.html">2023</a></li>
         </ul>
       </nav>
     </header>
+
     <main class="container" id="main">
-      <section class="nominations">
-        <h1 class="hd-1">Games Nominees This year - 2025</h1>
+      <section class="nominations" aria-labelledby="nominees-title">
+        <h1 class="hd-1" id="nominees-title">
+          Games Nominees This year - 2025
+        </h1>
 
         <ul class="nominations-list">
           <li>
             <div>
-              <img src="images/nominees/2025/kingdom.webp" alt="" />
+              <img
+                src="images/nominees/2025/kingdom.webp"
+                alt="Kingdom Come: Deliverance II box art"
+              />
             </div>
             <span>Kingdom Come: Deliverance II</span>
           </li>
           <li>
             <div>
-              <img src="images/nominees/2025/hollow.webp" alt="" />
+              <img
+                src="images/nominees/2025/hollow.webp"
+                alt="Hollow Knight: Silksong key visual"
+              />
             </div>
             <span>Hollow Knight: Silksong</span>
           </li>
           <li>
             <div>
-              <img src="images/nominees/2025/hades.webp" alt="" />
+              <img
+                src="images/nominees/2025/hades.webp"
+                alt="Hades II official game poster"
+              />
             </div>
             <span>Hades II</span>
           </li>
           <li>
             <div>
-              <img src="images/nominees/2025/donkey.png" alt="" />
+              <img
+                src="images/nominees/2025/donkey.png"
+                alt="Donkey Kong Bananza promotional image"
+              />
             </div>
             <span>Donkey Kong Bananza</span>
           </li>
           <li>
             <div>
-              <img src="images/nominees/2025/ds2.webp" alt="" />
+              <img
+                src="images/nominees/2025/ds2.webp"
+                alt="Death Stranding 2: On the Beach cover art"
+              />
             </div>
             <span>Death Stranding 2</span>
           </li>
           <li>
             <div>
-              <img src="images/nominees/2025/expedition.webp" alt="" />
+              <img
+                src="images/nominees/2025/expedition.webp"
+                alt="Clair Obscur: Expedition 33 main characters art"
+              />
             </div>
             <span>Clair Obscur: Expedition 33</span>
           </li>
         </ul>
       </section>
-      <section class="winner-section">
-        <h2 class="hd-2">🏆 Winner</h2>
+
+      <section class="winner-section" aria-labelledby="winner-title">
+        <h2 class="hd-2" id="winner-title">🏆 Winner</h2>
         <p>Clair Obscur: Expedition 33</p>
 
         <img
           class="winner-img"
           src="images/nominees/2025/expedition.webp"
-          alt=""
+          alt="GOTY Winner: Clair Obscur: Expedition 33 cover art"
         />
       </section>
     </main>
-    <footer class="main-footer"></footer>
   </body>
 </html>

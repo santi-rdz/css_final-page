@@ -3,77 +3,106 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>2023 Nominees - The GOTY Archive</title>
     <link rel="stylesheet" href="css/styles.css" />
   </head>
   <body>
-    <a href="#main" class="skip-link">skip to main &darr;</a>
+    <a href="#main" class="skip-link">skip to main content &darr;</a>
 
     <header class="main-header">
       <div class="logo">
         <img
           src="https://cdn.thegameawards.com//frontend/svgs/tga_icon_2024.svg"
-          alt=""
+          alt="The Game Awards official icon"
         />
         <p>The GOTY Archive 2023-2025</p>
       </div>
-      <nav class="main-nav">
+
+      <nav class="main-nav" aria-label="Yearly archives">
         <ul class="nav-list">
           <li><a href="index.html">This Year (2025)</a></li>
           <li><a href="2024.html">2024</a></li>
-          <li><a class="link-active" href="2023.html">2023</a></li>
+          <li>
+            <a class="link-active" href="2023.html" aria-current="page">2023</a>
+          </li>
         </ul>
       </nav>
     </header>
+
     <main class="container" id="main">
-      <section class="nominations">
-        <h1 class="hd-1">Games Nominees - 2023</h1>
+      <section class="nominations" aria-labelledby="nominations-title-2023">
+        <h1 class="hd-1" id="nominations-title-2023">Games Nominees - 2023</h1>
+
         <ul class="nominations-list">
           <li>
             <div>
-              <img src="images/nominees/2023/baldur.webp" alt="" />
+              <img
+                src="images/nominees/2023/baldur.webp"
+                alt="Baldur's Gate 3 cover art"
+              />
             </div>
             <span>Baldur's Gate III</span>
           </li>
           <li>
             <div>
-              <img src="images/nominees/2023/alanawake.jpg" alt="" />
+              <img
+                src="images/nominees/2023/alanawake.jpg"
+                alt="Alan Wake 2 official key visual"
+              />
             </div>
             <span>Alan Wake II</span>
           </li>
           <li>
             <div>
-              <img src="images/nominees/2023/spider.webp" alt="" />
+              <img
+                src="images/nominees/2023/spider.webp"
+                alt="Marvel's Spider-Man 2 promotional art"
+              />
             </div>
             <span>Marvel's Spider-Man 2</span>
           </li>
           <li>
             <div>
-              <img src="images/nominees/2023/re4.jpg" alt="" />
+              <img
+                src="images/nominees/2023/re4.jpg"
+                alt="Resident Evil 4 Remake game cover"
+              />
             </div>
             <span>Resident Evil 4 (Remake)</span>
           </li>
           <li>
             <div>
-              <img src="images/nominees/2023/mario.webp" alt="" />
+              <img
+                src="images/nominees/2023/mario.webp"
+                alt="Super Mario Bros. Wonder colorful box art"
+              />
             </div>
             <span>Super Mario Bros. Wonder</span>
           </li>
           <li>
             <div>
-              <img src="images/nominees/2023/zelda.jpg" alt="" />
+              <img
+                src="images/nominees/2023/zelda.jpg"
+                alt="The Legend of Zelda: Tears of the Kingdom key art"
+              />
             </div>
             <span>The Legend of Zelda: Tears of the Kingdom</span>
           </li>
         </ul>
       </section>
-      <section class="winner-section">
-        <h2 class="hd-2">🏆 Winner</h2>
+
+      <section class="winner-section" aria-labelledby="winner-title-2023">
+        <h2 class="hd-2" id="winner-title-2023">🏆 Winner</h2>
         <p>Baldur's Gate III</p>
 
-        <img class="winner-img" src="images/nominees/2023/baldur.webp" alt="" />
+        <img
+          class="winner-img"
+          src="images/nominees/2023/baldur.webp"
+          alt="Game of the Year 2023 Winner: Baldur's Gate 3"
+        />
       </section>
     </main>
+
     <footer class="main-footer"></footer>
   </body>
 </html>

@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>2024 Nominees - The GOTY Archive</title>
     <link rel="stylesheet" href="css/styles.css" />
   </head>
   <body>
@@ -13,68 +13,96 @@
       <div class="logo">
         <img
           src="https://cdn.thegameawards.com//frontend/svgs/tga_icon_2024.svg"
-          alt=""
+          alt="The Game Awards official icon"
         />
         <p>The GOTY Archive 2023-2025</p>
       </div>
-      <nav class="main-nav">
+
+      <nav class="main-nav" aria-label="Yearly archives">
         <ul class="nav-list">
           <li><a href="index.html">This Year (2025)</a></li>
-          <li><a class="link-active" href="2024.html">2024</a></li>
+          <li>
+            <a class="link-active" href="2024.html" aria-current="page">2024</a>
+          </li>
           <li><a href="2023.html">2023</a></li>
         </ul>
       </nav>
     </header>
+
     <main class="container" id="main">
-      <section class="nominations">
-        <h1 class="hd-1">Games Nominees - 2025</h1>
+      <section class="nominations" aria-labelledby="nominations-title">
+        <h1 class="hd-1" id="nominations-title">Games Nominees - 2024</h1>
 
         <ul class="nominations-list">
           <li>
             <div>
-              <img src="images/nominees/2024/astro.jpg" alt="" />
+              <img
+                src="images/nominees/2024/astro.jpg"
+                alt="Astro Bot cover art"
+              />
             </div>
             <span>Astro Bot</span>
           </li>
           <li>
             <div>
-              <img src="images/nominees/2024/balatro.webp" alt="" />
+              <img
+                src="images/nominees/2024/balatro.webp"
+                alt="Balatro game visual"
+              />
             </div>
             <span>Balatro</span>
           </li>
           <li>
             <div>
-              <img src="images/nominees/2024/wukong.webp" alt="" />
+              <img
+                src="images/nominees/2024/wukong.webp"
+                alt="Black Myth: Wukong key art"
+              />
             </div>
             <span>Black Myth: Wukong</span>
           </li>
           <li>
             <div>
-              <img src="images/nominees/2024/elden.webp" alt="" />
+              <img
+                src="images/nominees/2024/elden.webp"
+                alt="Elden Ring: Shadow of the Erdtree expansion art"
+              />
             </div>
             <span>Elden ring: Shadow of the Erdtree</span>
           </li>
           <li>
             <div>
-              <img src="images/nominees/2024/fantasy.png" alt="" />
+              <img
+                src="images/nominees/2024/fantasy.png"
+                alt="Final Fantasy VII Rebirth cover art"
+              />
             </div>
             <span>Final Fantasy VII Rebirth</span>
           </li>
           <li>
             <div>
-              <img src="images/nominees/2024/metaphor.webp" alt="" />
+              <img
+                src="images/nominees/2024/metaphor.webp"
+                alt="Metaphor: ReFantazio official poster"
+              />
             </div>
             <span>Metaphor: ReFantazio</span>
           </li>
         </ul>
       </section>
-      <section class="winner-section">
-        <h2 class="hd-2">🏆 Winner</h2>
+
+      <section class="winner-section" aria-labelledby="winner-title">
+        <h2 class="hd-2" id="winner-title">🏆 Winner</h2>
         <p>Astro Bot</p>
 
-        <img class="winner-img" src="images/nominees/2024/astro.jpg" alt="" />
+        <img
+          class="winner-img"
+          src="images/nominees/2024/astro.jpg"
+          alt="Game of the Year 2024 Winner: Astro Bot"
+        />
       </section>
     </main>
+
     <footer class="main-footer"></footer>
   </body>
 </html>
